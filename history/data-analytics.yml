@@ -1,7 +1,7 @@
 url: https://superset.p2.csgroup.space
-status: down
-code: 503
-responseTime: 510
-lastUpdated: 2026-12-09T07:27:19.171Z
+status: up
+code: 200
+responseTime: 3569
+lastUpdated: 2026-12-10T11:01:27.024Z
 startTime: 2022-10-10T11:39:17.000Z
 generator: Upptime <https://github.com/upptime/upptime>
